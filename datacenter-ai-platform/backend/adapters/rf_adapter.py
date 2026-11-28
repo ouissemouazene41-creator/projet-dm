@@ -259,7 +259,7 @@ class RandomForestHVACAdapter:
         curve = []
         for i in range(recent_n):
             curr_p = float(self.test_pred[i])
-            opt_p = curr_p * (1.0 - min(0.22, max(0.05, saving_pct / 100.0)))
+            opt_p = curr_p * (1.0 - saving_pct / 100.0)
             curve.append(
                 {
                     "slot": f"{i:02d}:00",
