@@ -23,7 +23,7 @@ from sklearn.model_selection import train_test_split
 BACKEND_DIR = Path(__file__).resolve().parent.parent
 CACHE_DIR = BACKEND_DIR / "cache"
 CACHE_DIR.mkdir(parents=True, exist_ok=True)
-REPO_ROOT = Path(r"C:\Users\HP\.gemini\antigravity\scratch\projet-dm")
+REPO_ROOT = Path(__file__).resolve().parents[3]
 RF_CACHE_PATH = CACHE_DIR / "rf_hvac_models.pkl"
 RF_KAGGLE_CACHE_PATH = CACHE_DIR / "rf_hvac_models_kaggle.pkl"
 

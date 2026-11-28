@@ -17,7 +17,7 @@ from typing import Any, Dict, List, Optional
 import numpy as np
 import torch
 
-REPO_ROOT = Path(r"C:\Users\HP\.gemini\antigravity\scratch\projet-dm")
+REPO_ROOT = Path(__file__).resolve().parents[3]
 CNN_DIR = REPO_ROOT / "Datacenter_Energy_Efficiency"
 
 if str(CNN_DIR) not in sys.path:

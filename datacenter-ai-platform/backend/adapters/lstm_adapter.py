@@ -23,7 +23,7 @@ from sklearn.preprocessing import MinMaxScaler
 BACKEND_DIR = Path(__file__).resolve().parent.parent
 CACHE_DIR = BACKEND_DIR / "cache"
 CACHE_DIR.mkdir(parents=True, exist_ok=True)
-REPO_ROOT = Path(r"C:\Users\HP\.gemini\antigravity\scratch\projet-dm")
+REPO_ROOT = Path(__file__).resolve().parents[3]
 LSTM_WEIGHTS_PATH = CACHE_DIR / "lstm_workload.pt"
 LSTM_KAGGLE_WEIGHTS_PATH = CACHE_DIR / "lstm_workload_kaggle.pt"
 
